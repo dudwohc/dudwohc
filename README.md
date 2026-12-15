@@ -4,9 +4,6 @@
   **안 되면 될 때까지, 포기하지 않는 개발자**
 </div>
 
-## 👋 About Me
-꾸준한 학습과 문제 해결을 통해 성장하는 백엔드 개발자 조영재입니다.
-
 ## 🛠 Tech Stack
 **Back-End**
 
@@ -20,13 +17,6 @@
 
 ![Tools](https://skillicons.dev/icons?i=mysql,aws,git)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-
-## 📂 Projects
-- **고용·산재 AI 상담 서비스** — Java, Spring Boot, AWS, MySQL
-- **TravieAI – 여행 일정 관리 챗봇** — Java, Spring MVC, MySQL
-
-## 🏆 Awards
-- 스마트인재개발원 프로젝트 우수상 2회
 
 ## 📫 Contact
 [![Gmail](https://img.shields.io/badge/Gmail-A970F5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dudtp104@gmail.com)
